@@ -16,7 +16,7 @@ function Projects() {
       subtitle: "UPI Proxy Wallet for International Tourists",
       description: "Fintech proof-of-concept enabling international tourists to transact via UPI without a local bank account. Passport-based KYC, Razorpay wallet top-up, ledger-based debit through a corporate proxy UPI account, Grok-powered spend insights.",
       tech: ["Spring Boot", "React", "PostgreSQL", "Razorpay", "Cloudinary", "Grok AI", "AWS EC2"],
-      link: "https://foreignpay.duckdns.org/",
+      link: "https://foreignpay.sharansc.tech",
       github: "https://github.com/Sharan-0-dot/ForeignPay",
     },
     {
@@ -24,7 +24,7 @@ function Projects() {
       subtitle: "Intelligent Freight Marketplace",
       description: "Polyglot freight marketplace connecting companies with drivers via competitive bidding. XGBoost predicts optimal freight pricing; full shipment lifecycle across separate Java and Python microservices.",
       tech: ["Spring Boot", "Microservices", "FastAPI", "XGBoost", "PostgreSQL", "React", "Docker", "AWS EC2"],
-      link: "https://freightiq.duckdns.org/",
+      link: "https://freightiq.sharansc.tech",
       github: "https://github.com/Sharan-0-dot/FreightIQ",
     },
     {
