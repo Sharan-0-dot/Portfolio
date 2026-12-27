@@ -4,6 +4,12 @@ import { eyebrow, heading, gradientText, bodyText, chip, cardBase, fontDisplay, 
 function Certifications() {
   const achievements = [
     {
+      title: "1st Place — GCEM Hacks 5.0",
+      issuer: "Hacks 5.0 · GCEM",
+      date: "2026",
+      description: "Built ResonAI - Instant Pre-FEM Structural Dynamics & Vibration Triage.",
+    },
+    {
       title: "1st Place — OxyHack",
       issuer: "OxyHack · Oxford",
       date: "2026",
@@ -11,7 +17,7 @@ function Certifications() {
     },
     {
       title: "2nd Place — HackSetu",
-      issuer: "BNMIT · TATVA",
+      issuer: "TATVA · BNMIT",
       date: "2026",
       description: "Built SAHAJ — an intelligent traffic management system with ML-driven signal control, sourced from Bangalore City Traffic Police problem statements.",
     },
