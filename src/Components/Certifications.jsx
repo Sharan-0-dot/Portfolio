@@ -24,6 +24,7 @@ function Certifications() {
   ];
 
   const certifications = [
+    { title: "SAP Joule Studio Developer", issuer: "SAP", date: "2026", image: "/sap_joule.png", link: "https://www.credly.com/badges/f48c20ed-c36e-484f-945e-54178abaed89/public_url" },
     { title: "Cloud Computing 101", issuer: "AWS", date: "2025", image: "/cloud.png", link: "https://www.credly.com/badges/8541cdbd-022e-4c98-9535-affdc0470d95/public_url" },
     { title: "Problem Solving (Intermediate)", issuer: "HackerRank", date: "2025", credentialId: "e0eaaf7e4c99", image: "/problem-solving(in).png", link: "https://www.hackerrank.com/certificates/e0eaaf7e4c99" },
     { title: "Java", issuer: "HackerRank", date: "2025", credentialId: "d19baa412ea5", image: "/java.png", link: "https://www.hackerrank.com/certificates/d19baa412ea5" },
